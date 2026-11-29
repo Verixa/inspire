@@ -1,0 +1,66 @@
+/* The page deliberately keeps the browser's plain white default appearance.
+   Visual styling belongs to the three option cards only. */
+h1 { font-size: 3rem; }
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.design-card {
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'DM Sans', Arial, sans-serif;
+  display: block;
+  min-width: 0;
+  border: 1px solid #b7b7b7;
+  text-decoration: none;
+  overflow: hidden;
+}
+
+.design-card:focus-visible { outline: 3px solid #000; outline-offset: 4px; }
+.design-card:hover { border-color: #000; }
+.design-card h2 { margin: 0; padding: 20px 12px; text-align: center; }
+.library-card { background: #f2eddf; color: #243c31; }
+.library-card h2 { font: 500 30px/1.2 var(--serif); border-top: 1px solid #c9c8b7; }
+.field-card { background: #f1f1e6; color: #596342; }
+.field-card h2 { font: italic 500 30px/1.2 var(--serif); border-top: 1px solid #d2d6c0; }
+.table-card { background: #fcf7ed; color: #934a32; }
+.table-card h2 { font: 500 24px/1.5 var(--sans); letter-spacing: -1px; border-top: 1px solid #e2d7c7; }
+
+.mini { position: relative; aspect-ratio: 1.35; overflow: hidden; container-type: inline-size; }
+.mini * { box-sizing: border-box; }
+.mini img { display: block; }
+.mini-head { position: absolute; top: 6%; left: 6%; right: 6%; display: flex; align-items: center; justify-content: space-between; font: 500 7cqw/.9 var(--serif); letter-spacing: -.3cqw; }
+.mini-head span { font: 500 1.1cqw/1.4 var(--sans); letter-spacing: .25cqw; max-width: 28%; text-align: right; }
+.mini-eyebrow { display: block; font: 500 1.1cqw/1.4 var(--sans); letter-spacing: .3cqw; }
+.mini-button { display: inline-block; font: 400 1.4cqw/1.4 var(--sans); padding: 1.8cqw 2.3cqw; margin-top: 3.2cqw; }
+
+.mini-library-copy { position: absolute; top: 27%; left: 6%; z-index: 1; }
+.mini-library-copy strong { font: 400 8cqw/1.05 var(--serif); display: block; margin-top: 2.7cqw; letter-spacing: -.15cqw; }
+.mini-library .mini-button { background: #243c31; color: #f3ecdc; }
+.mini-library > img { position: absolute; right: 6%; top: 26%; height: 60%; width: 37%; object-fit: cover; object-position: 38%; }
+.mini-library-foot { position: absolute; bottom: 6%; left: 6%; right: 6%; padding-top: 2.5cqw; border-top: 1px solid #c9c8b7; display: flex; justify-content: space-between; font: 400 1.1cqw var(--sans); letter-spacing: .2cqw; }
+
+.mini-field .mini-head { font-style: italic; }
+.mini-botanical { position: absolute; left: -9%; top: 21%; width: 40%; height: 75%; transform: rotate(-13deg); }
+.mini-field-copy { position: absolute; top: 33%; right: 3%; width: 83%; text-align: center; }
+.mini-field-copy strong { display: block; font: 400 8.5cqw/1 var(--serif); letter-spacing: -.2cqw; margin-top: 3.5cqw; }
+.mini-field .mini-button { border: 1px solid #818c6b; margin-top: 5cqw; }
+.mini-field-note { position: absolute; bottom: 14%; right: 6%; font: italic 3.4cqw var(--serif); transform: rotate(-9deg); color: #8b946c; }
+.mini-field-foot { position: absolute; bottom: 6%; width: 100%; text-align: center; font: 400 1.1cqw var(--sans); letter-spacing: .3cqw; }
+
+.mini-table .mini-head { font-family: var(--sans); font-weight: 600; font-size: 6cqw; letter-spacing: -.4cqw; }
+.mini-table-copy { position: absolute; top: 27%; left: 6%; z-index: 1; }
+.mini-table-copy strong { display: block; font: 500 6.7cqw/1.03 var(--sans); letter-spacing: -.3cqw; }
+.mini-table-copy strong i { font: italic 8.1cqw/.9 var(--serif); display: block; margin-top: 1.8cqw; letter-spacing: -.15cqw; }
+.mini-table .mini-button { background: #9b5037; color: #fcf7ed; margin-top: 3.6cqw; }
+.mini-table > img { position: absolute; right: 6%; top: 24%; width: 40%; height: 67%; object-fit: cover; border-radius: 24cqw 24cqw 0 0; object-position: 50%; }
+.mini-date { position: absolute; right: 3%; bottom: 5%; background: #ebc37d; border-radius: 50%; width: 15cqw; height: 15cqw; display: flex; flex-direction: column; align-items: center; justify-content: center; font: 400 1.1cqw/1.1 var(--sans); transform: rotate(10deg); }
+.mini-date br { display: none; }
+.mini-date b { font: 400 6.5cqw/1 var(--serif); }
+
+@media (max-width: 800px) {
+  .options { grid-template-columns: 1fr; }
+  .design-card { width: 100%; max-width: 480px; }
+}
