@@ -16,4 +16,6 @@ Photos from Unsplash, stored locally:
 - Library: [Alfons Morales](https://unsplash.com/photos/ylswjsy7stw), image `photo-1507842217343-583bb7270b66`.
 - Coffee with friends: [Nathan Dumlao](https://unsplash.com/photos/6VhPY27jdps), image `photo-1495474472287-4d71bcdd2085`.
 
+The current Around the Table hero, `assets/books-and-pastries.jpg`, is an illustrative photograph generated with the built-in image-generation tool, not a photograph of a past event. Its [generation prompt](assets/books-and-pastries-prompt.txt) is retained with the asset. The original coffee image is retained as an earlier design asset.
+
 Botanical illustrations and favicon are project-native SVG. Cormorant Garamond, DM Sans, and Lora are locally hosted Google Fonts; see the font license files in `assets/`.
