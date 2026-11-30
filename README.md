@@ -1,9 +1,8 @@
 # Inspire: A Charlotte Mason Gathering
 
-A public design exploration for the April 24, 2027 gathering at Metropolitan Bible Church in Ottawa. The front page links to three complete visual directions:
+A public design exploration for the April 24, 2027 gathering at Metropolitan Bible Church in Ottawa. The front page links to two complete visual directions:
 
 - `living-library.html` — The Living Library
-- `field-notebook.html` — The Field Notebook
 - `around-the-table.html` — Around the Table
 
 Plain HTML, CSS, and a small script for copying design links. No build step, accounts, analytics, or backend. Serve the repository root locally with `python -m http.server 4173`. GitHub Pages publishes the root of `main`.
