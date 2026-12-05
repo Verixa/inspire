@@ -1,0 +1,57 @@
+:root {
+  color-scheme: light;
+  --paper: #f3eddf;
+  --ink: #263c31;
+  --line: #c8c7b3;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'DM Sans', Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
+.save-date-layout { min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+.save-date-copy { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 4rem 2rem; }
+h1 { margin: 0; font-family: var(--serif); font-weight: 400; }
+h1 span { display: block; }
+.invitation { font-size: 1.625rem; line-height: 1.4; }
+.event-name { margin: 1.125rem 0 1.25rem; font-size: clamp(6rem, 10.5vw, 10rem); line-height: .86; letter-spacing: -.045em; }
+.event-subtitle { font-size: clamp(1.625rem, 2.4vw, 2.25rem); line-height: 1.2; }
+.save-date-details { width: min(100%, 27rem); border-top: 1px solid var(--line); margin-top: 2.75rem; padding-top: 2rem; }
+.event-date { margin: 0; font: 500 1.25rem/1.5 var(--sans); }
+.event-location { margin: 1.25rem 0 0; font: 400 1.0625rem/1.8 var(--sans); }
+.event-location a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .25em; text-decoration-color: #8c947b; }
+.event-location a:hover { text-decoration-color: var(--ink); }
+.event-location a:focus-visible { outline: 2px solid var(--ink); outline-offset: 5px; }
+.registration-status { margin: 2rem 0 0; font: italic 400 1.75rem/1.3 var(--serif); }
+.save-date-photo { position: relative; overflow: hidden; background: #263c31; }
+.save-date-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 38% center; }
+.save-date-photo::after { content: ''; position: absolute; inset: 1.125rem; border: 1px solid #f3eddf80; pointer-events: none; }
+
+@media (max-width: 700px) {
+  .save-date-layout { grid-template-columns: 1fr; grid-template-rows: 8.5rem minmax(0, 1fr); }
+  .save-date-photo { grid-row: 1; }
+  .save-date-photo img { object-position: center 38%; }
+  .save-date-photo::after { inset: .625rem; }
+  .save-date-copy { padding: 2.25rem 1.375rem; }
+  .invitation { font-size: 1.375rem; }
+  .event-name { font-size: clamp(5.25rem, 21vw, 7rem); margin: .75rem 0 1rem; }
+  .event-subtitle { font-size: 1.625rem; }
+  .save-date-details { margin-top: 1.875rem; padding-top: 1.5rem; }
+  .event-date { font-size: 1.0625rem; }
+  .event-location { margin-top: 1rem; font-size: 1rem; }
+  .registration-status { margin-top: 1.5rem; font-size: 1.5rem; }
+}
+
+@media (max-width: 370px) {
+  .save-date-layout { grid-template-rows: 6rem minmax(0, 1fr); }
+  .save-date-copy { padding: 1.75rem 1.125rem; }
+  .event-name { font-size: 5rem; }
+  .event-subtitle { font-size: 1.5rem; }
+  .save-date-details { margin-top: 1.5rem; padding-top: 1.25rem; }
+}
+
+@media print {
+  .save-date-layout { min-height: auto; grid-template-columns: 1fr; }
+  .save-date-photo { display: none; }
+  .save-date-copy { padding: 3rem 1rem; }
+}

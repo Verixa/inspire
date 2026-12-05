@@ -5,6 +5,8 @@ A public design exploration for the April 24, 2027 gathering at Metropolitan Bib
 - `living-library.html` — The Living Library
 - `around-the-table.html` — Around the Table
 
+`save-the-date.html` is the minimal public invitation in the Living Library style. Share https://inspirecm.ca/save-the-date.html on social media; it includes a dedicated preview image and a Google Maps link to the church at 2176 Prince of Wales Drive, Ottawa. The home page remains the two-option design chooser.
+
 Plain HTML, CSS, and a small script for copying design links. No build step, accounts, analytics, or backend. Serve the repository root locally with `python -m http.server 4173`. GitHub Pages publishes the root of `main`.
 
 Event name, date, city, and venue are confirmed. All other prose is proposed copy. Registration, hours, pricing, and programme are intentionally unannounced. The contact email comes from the supplied previous invitation. Review pages ask search engines not to index them while the design is being chosen.
