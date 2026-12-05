@@ -41,16 +41,18 @@ Draw-CenteredText 'Saturday April 24, 2027' 379 46 $fonts[3]
 Draw-CenteredText "At the Metropolitan Bible Church`nin Ottawa" 438 70 $fonts[4]
 Draw-CenteredText 'Registration coming soon' 535 52 $fonts[5]
 
-$photo = [System.Drawing.Image]::FromFile((Join-Path $assetDirectory 'library.jpg'))
-$sourceWidth = [single]($photo.Height * 440 / 630)
-$sourceX = [single](($photo.Width - $sourceWidth) * .38)
-$graphics.DrawImage($photo, [System.Drawing.Rectangle]::new(760, 0, 440, 630), $sourceX, 0, $sourceWidth, $photo.Height, [System.Drawing.GraphicsUnit]::Pixel)
+$photo = [System.Drawing.Image]::FromFile((Join-Path $assetDirectory 'vintage-books-and-coffee.jpg'))
+$graphics.FillRectangle($inkBrush, 760, 0, 440, 630)
+$photoWidth = [single]396
+$photoHeight = [single]($photo.Height * $photoWidth / $photo.Width)
+$photoTop = [single]((630 - $photoHeight) / 2)
+$graphics.DrawImage($photo, [System.Drawing.RectangleF]::new(782, $photoTop, $photoWidth, $photoHeight))
 $graphics.DrawRectangle($photoPen, 781, 21, 398, 588)
 
 $jpegEncoder = [System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object MimeType -eq 'image/jpeg'
 $jpegParameters = [System.Drawing.Imaging.EncoderParameters]::new(1)
 $jpegParameters.Param[0] = [System.Drawing.Imaging.EncoderParameter]::new([System.Drawing.Imaging.Encoder]::Quality, [long]90)
-$bitmap.Save((Join-Path $assetDirectory 'save-the-date-social.jpg'), $jpegEncoder, $jpegParameters)
+$bitmap.Save((Join-Path $assetDirectory 'save-the-date-vintage-social.jpg'), $jpegEncoder, $jpegParameters)
 
 $photo.Dispose()
 $jpegParameters.Dispose()
@@ -62,4 +64,4 @@ $inkBrush.Dispose()
 $graphics.Dispose()
 $bitmap.Dispose()
 $fontCollection.Dispose()
-Write-Output 'Created assets/save-the-date-social.jpg (1200 x 630).'
+Write-Output 'Created assets/save-the-date-vintage-social.jpg (1200 x 630).'

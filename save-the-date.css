@@ -23,14 +23,13 @@ h1 span { display: block; }
 .event-location a:hover { text-decoration-color: var(--ink); }
 .event-location a:focus-visible { outline: 2px solid var(--ink); outline-offset: 5px; }
 .registration-status { margin: 2rem 0 0; font: italic 400 1.75rem/1.3 var(--serif); }
-.save-date-photo { position: relative; overflow: hidden; background: #263c31; }
-.save-date-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 38% center; }
+.save-date-photo { position: relative; display: grid; align-items: center; padding: 2.25rem; overflow: hidden; background: #263c31; }
+.save-date-photo img { display: block; width: 100%; height: auto; }
 .save-date-photo::after { content: ''; position: absolute; inset: 1.125rem; border: 1px solid #f3eddf80; pointer-events: none; }
 
 @media (max-width: 700px) {
-  .save-date-layout { grid-template-columns: 1fr; grid-template-rows: 8.5rem minmax(0, 1fr); }
-  .save-date-photo { grid-row: 1; }
-  .save-date-photo img { object-position: center 38%; }
+  .save-date-layout { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr); }
+  .save-date-photo { grid-row: 1; padding: .75rem; }
   .save-date-photo::after { inset: .625rem; }
   .save-date-copy { padding: 2.25rem 1.375rem; }
   .invitation { font-size: 1.375rem; }
@@ -43,7 +42,6 @@ h1 span { display: block; }
 }
 
 @media (max-width: 370px) {
-  .save-date-layout { grid-template-rows: 6rem minmax(0, 1fr); }
   .save-date-copy { padding: 1.75rem 1.125rem; }
   .event-name { font-size: 5rem; }
   .event-subtitle { font-size: 1.5rem; }
