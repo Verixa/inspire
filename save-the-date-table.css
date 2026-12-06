@@ -1,0 +1,42 @@
+.table-save-date {
+  --paper: #fcf8ef;
+  --ink: #934d36;
+  --line: #e2d7c7;
+}
+
+.table-save-date .save-date-layout { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+.table-save-date .save-date-copy { align-items: flex-start; text-align: left; padding: clamp(2rem, 6vw, 6rem); }
+.table-save-date .invitation { font: 400 1.125rem/1.5 var(--sans); }
+.table-save-date .event-name { font: 500 clamp(5.5rem, 8vw, 8rem)/1 var(--sans); letter-spacing: -.065em; margin: 1rem 0 1.25rem; }
+.table-save-date .event-subtitle { max-width: 28rem; font-style: italic; font-size: clamp(1.75rem, 3vw, 2.75rem); }
+.table-save-date .save-date-details { margin-top: 2.25rem; padding-top: 1.75rem; }
+.table-save-date .event-date { font-size: 1.25rem; }
+.table-save-date .event-location a { text-decoration-color: #bb8e78; }
+.table-save-date .registration-status { margin-top: 1.75rem; font-size: 1.875rem; }
+.table-save-date .save-date-photo { align-self: center; width: calc(100% - 3rem); max-width: 34rem; margin: 3rem 3rem 3rem 0; padding: 0; background: transparent; }
+.table-save-date .save-date-photo img { aspect-ratio: .94; object-fit: cover; border-radius: 18rem 18rem .25rem .25rem; }
+.table-save-date .save-date-photo::after { display: none; }
+
+@media (max-width: 1000px) and (min-width: 701px) {
+  .table-save-date .save-date-copy { padding: 3rem 2rem; }
+  .table-save-date .event-name { font-size: 5.5rem; }
+  .table-save-date .event-subtitle { font-size: 2rem; }
+}
+
+@media (max-width: 700px) {
+  .table-save-date .save-date-layout { grid-template-columns: 1fr; grid-template-rows: auto auto; }
+  .table-save-date .save-date-copy { padding: 2.25rem 1.5rem 1.75rem; }
+  .table-save-date .invitation { font-size: 1rem; }
+  .table-save-date .event-name { font-size: clamp(4.75rem, 20vw, 6rem); margin: .75rem 0 1rem; }
+  .table-save-date .event-subtitle { font-size: 2rem; }
+  .table-save-date .save-date-details { margin-top: 1.75rem; padding-top: 1.5rem; }
+  .table-save-date .event-date { font-size: 1.0625rem; }
+  .table-save-date .registration-status { margin-top: 1.25rem; font-size: 1.625rem; }
+  .table-save-date .save-date-photo { grid-row: auto; width: calc(100% - 3rem); max-width: 24rem; margin: 0 auto 1.5rem; }
+  .table-save-date .save-date-photo img { aspect-ratio: 1.15; object-position: center 60%; }
+}
+
+@media print {
+  .table-save-date .save-date-layout { grid-template-columns: 1fr; }
+  .table-save-date .save-date-copy { align-items: center; text-align: center; }
+}
