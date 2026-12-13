@@ -20,7 +20,7 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .text-link{display:inline-block;font-size:13px;border-bottom:1px solid;padding-bottom:5px}
 .text-link span{margin-left:22px}
 .text-link:hover{opacity:.7}
-.hero-description{font-size:15px;line-height:1.9;max-width:360px}
+.hero-description{font-size:18px;line-height:1.9;max-width:360px}
 .event-footer{padding:29px 0;display:flex;gap:20px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);font-size:10px;letter-spacing:.5px}
 .library{--paper:#f3eddf;--ink:#263c31;--line:#d4d0be;--muted:#717260}
 .library-hero{display:grid;grid-template-columns:1.1fr 1fr;gap:75px;padding:62px 0 60px;align-items:center}
@@ -51,7 +51,7 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .wrap{width:calc(100% - 44px)}
 .library-hero{grid-template-columns:1fr 1fr;gap:30px;padding-block:42px}
 .library-hero h1{font-size:56px;letter-spacing:-1.5px}
-.hero-description{font-size:13px}
+.hero-description{font-size:16px}
 .library-hero .eyebrow{font-size:7px;letter-spacing:1.5px}
 .library-picture{height:390px;margin-right:8px}
 .bookplate{right:-15px;padding:18px 20px 13px;bottom:45px}
@@ -69,7 +69,7 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .library-hero{grid-template-columns:1fr;padding:34px 0 35px;gap:39px}
 .library-hero h1{font-size:66px;line-height:.98;margin:20px 0}
 .library-hero .eyebrow{font-size:8px}
-.hero-description{font-size:13px;max-width:325px}
+.hero-description{font-size:16px;max-width:325px}
 .library-hero .button{margin-top:22px}
 .library-picture{height:285px;margin-left:9px;margin-right:13px}
 .library-picture>img{object-position:50% 60%}
