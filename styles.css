@@ -26,7 +26,7 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .library-hero{display:grid;grid-template-columns:1.1fr 1fr;gap:75px;padding:62px 0 60px;align-items:center}
 .library-hero .eyebrow{font-size:9px}
 .library-hero h1{font:400 clamp(60px,6.05vw,88px)/.99 var(--serif);letter-spacing:-2px;margin:25px 0 27px}
-.library-hero h1 em{color:#6d7358}
+.library-hero h1 .gathering-subtitle{display:block;margin-top:.1em;font-size:.8em;font-style:italic;line-height:1.05;letter-spacing:-1px}
 .library-hero .button{margin-top:28px}
 .library-picture{height:510px;position:relative;margin-right:12px}
 .library-picture:before{content:'';position:absolute;inset:-12px 12px 12px -12px;border:1px solid #b8b7a1;z-index:0}
