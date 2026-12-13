@@ -13,7 +13,8 @@ body { margin: 0; background: var(--paper); color: var(--ink); -webkit-font-smoo
 .save-date-copy { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 4rem 2rem; }
 h1 { margin: 0; font-family: var(--serif); font-weight: 400; }
 h1 span { display: block; }
-.invitation { font-size: 1.625rem; line-height: 1.4; }
+.invitation { font-size: 2rem; line-height: 1.4; }
+.annual-edition { margin-top: .25rem; font-size: 1.25rem; line-height: 1.5; }
 .event-name { margin: 1.125rem 0 1.25rem; font-size: clamp(6rem, 10.5vw, 10rem); line-height: .86; letter-spacing: -.045em; }
 .event-subtitle { font-size: clamp(1.625rem, 2.4vw, 2.25rem); line-height: 1.2; }
 .save-date-details { width: min(100%, 27rem); border-top: 1px solid var(--line); margin-top: 2.75rem; padding-top: 2rem; }
@@ -26,13 +27,20 @@ h1 span { display: block; }
 .save-date-photo { position: relative; display: grid; align-items: center; padding: 2.25rem; overflow: hidden; background: #263c31; }
 .save-date-photo img { display: block; width: 100%; height: auto; }
 .save-date-photo::after { content: ''; position: absolute; inset: 1.125rem; border: 1px solid #f3eddf80; pointer-events: none; }
+.save-date-picture { position: relative; min-width: 0; }
+.library-save-date .save-date-picture img { aspect-ratio: 3 / 4; object-fit: cover; object-position: 35%; }
+.save-date-quote { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(300px, calc(100% - 24px)); margin: 0; padding: 22px 24px 18px; background: var(--paper); color: var(--ink); text-align: center; font: italic 400 clamp(24px, 2.2vw, 30px)/1.2 var(--serif); outline: 1px solid var(--line); outline-offset: -7px; box-shadow: 0 3px 12px #00000014; }
+.save-date-quote p { margin: 0; }
+.save-date-quote cite { display: block; margin-top: 12px; font: 400 14px/1.4 var(--sans); }
+.save-date-quote > span { display: block; margin-top: 7px; color: #717260; font: 400 23px/1 var(--serif); }
 
 @media (max-width: 700px) {
   .save-date-layout { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr); }
   .save-date-photo { grid-row: 1; padding: .75rem; }
   .save-date-photo::after { inset: .625rem; }
+  .library-save-date .save-date-picture img { aspect-ratio: 4 / 3; }
   .save-date-copy { padding: 2.25rem 1.375rem; }
-  .invitation { font-size: 1.375rem; }
+  .invitation { font-size: 1.75rem; }
   .event-name { font-size: clamp(5.25rem, 21vw, 7rem); margin: .75rem 0 1rem; }
   .event-subtitle { font-size: 1.625rem; }
   .save-date-details { margin-top: 1.875rem; padding-top: 1.5rem; }
